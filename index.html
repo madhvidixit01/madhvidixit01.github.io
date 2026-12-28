@@ -10,5 +10,15 @@ description: I help founders and small businesses turn what they know into clear
 <h2>How I can help</h2>
 {% include services.html %}
 
-<h2>Read something I wrote</h2>
-<p class="lead"><a href="{{ '/work/ai-competitive-advantage/' | relative_url }}">When everyone has access to AI, what becomes the real competitive advantage?</a></p>
+<h2>From my blog</h2>
+<p class="lead">Why customers notice, trust and choose a brand.</p>
+<ul class="posts">
+  {% for post in site.posts limit: 3 %}
+  <li>
+    <p class="date">{{ post.date | date: "%-d %B %Y" }}</p>
+    <h3><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3>
+    <p>{{ post.description }}</p>
+  </li>
+  {% endfor %}
+</ul>
+<p><a class="button" href="{{ '/blog/' | relative_url }}">Read all blogs</a></p>
