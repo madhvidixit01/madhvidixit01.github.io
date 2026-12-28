@@ -1,4 +1,4 @@
-:root { --cream: #efe8da; --ink: #161616; --soft: #574f41; --red: #b72d14; }
+:root { --cream: #e3f3fc; --ink: #10222e; --soft: #3b5362; --red: #075985; }
 * { box-sizing: border-box; }
 body { margin: 0; background: var(--cream); color: var(--ink); font: 400 1.0625rem/1.65 Inter, Arial, sans-serif; }
 .wrap { width: min(1080px, 100% - 2.5rem); margin-inline: auto; }
