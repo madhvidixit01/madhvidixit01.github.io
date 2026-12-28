@@ -1,0 +1,32 @@
+:root { --cream: #efe8da; --ink: #161616; --soft: #574f41; --red: #b72d14; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--cream); color: var(--ink); font: 400 1.0625rem/1.65 Inter, Arial, sans-serif; }
+.wrap { width: min(1080px, 100% - 2.5rem); margin-inline: auto; }
+.narrow { max-width: 680px; }
+main { padding-block: 3.5rem 5rem; }
+h1, h2, .logo { font-family: Fraunces, Georgia, serif; font-weight: 800; line-height: 1.12; text-wrap: balance; }
+h1 { font-size: clamp(2.4rem, 6vw, 4.2rem); margin: 0 0 1.25rem; }
+.narrow h1 { font-size: clamp(2.1rem, 5vw, 3rem); }
+h2 { font-size: 1.75rem; margin: 3rem 0 1rem; }
+h1 em { color: var(--red); font-style: normal; }
+a { color: var(--red); text-underline-offset: 3px; }
+a:focus-visible { outline: 3px solid var(--red); outline-offset: 4px; }
+img { max-width: 100%; height: auto; }
+.lead { font-size: 1.25rem; color: var(--soft); max-width: 36rem; }
+.top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: .75rem 2rem; padding-block: 1.5rem; }
+.logo { font-size: 1.4rem; color: var(--ink); text-decoration: none; }
+nav { display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; }
+nav a { color: var(--ink); text-decoration: none; padding-block: .4rem; }
+nav a:hover { color: var(--red); text-decoration: underline; }
+.button { display: inline-block; margin-top: 1rem; padding: .85rem 1.5rem; background: var(--red); color: #fff; font-weight: 600; text-decoration: none; }
+.button:hover { background: var(--ink); }
+.services { list-style: none; margin: 1.5rem 0 0; padding: 0; background: #fff; }
+.services a { display: grid; grid-template-columns: 1fr 1.6fr; gap: .25rem 2rem; padding: 1.35rem 1.5rem; color: var(--ink); text-decoration: none; }
+.services a:hover { background: var(--red); color: #fff; }
+.services strong { font-size: 1.15rem; font-weight: 600; }
+footer { background: var(--ink); color: #fff; }
+footer a { color: #fff; }
+.foot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 2rem; padding-block: 1.5rem; }
+.skip { position: absolute; left: -999px; }
+.skip:focus { left: 1rem; top: 1rem; background: #fff; padding: .75rem; }
+@media (max-width: 640px) { .services a { grid-template-columns: 1fr; } main { padding-top: 2rem; } }
