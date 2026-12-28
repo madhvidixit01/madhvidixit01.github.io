@@ -1,7 +1,7 @@
 ---
 layout: page
 title: About me
-description: I'm a digital marketing associate and content writer with a focus on AI and EdTech.
+description: I'm a freelance digital marketer and content writer with experience in LinkedIn, Instagram, Canva, and HubSpot CRM.
 ---
 I write LinkedIn posts, articles and video scripts, and I work on social media marketing.
 
