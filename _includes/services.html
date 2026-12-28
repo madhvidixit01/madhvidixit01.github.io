@@ -1,0 +1,11 @@
+{% assign services = site.pages | where: "layout", "service" | sort: "order" %}
+<ul class="services">
+  {% for s in services %}
+  <li>
+    <a href="{{ s.url | relative_url }}">
+      <strong>{{ s.title }}</strong>
+      <span>{{ s.description }}</span>
+    </a>
+  </li>
+  {% endfor %}
+</ul>
