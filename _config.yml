@@ -1,0 +1,10 @@
+title: Madhvi Dixit
+description: Freelance LinkedIn manager, content writer and digital marketer.
+url: "https://madhvidixit01.github.io"
+baseurl: ""
+email: madhvidixit30@gmail.com
+linkedin: https://www.linkedin.com/in/madhvi-dixit-38484231a/
+permalink: pretty
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
