@@ -30,3 +30,8 @@ footer a { color: #fff; }
 .skip { position: absolute; left: -999px; }
 .skip:focus { left: 1rem; top: 1rem; background: #fff; padding: .75rem; }
 @media (max-width: 640px) { .services a { grid-template-columns: 1fr; } main { padding-top: 2rem; } }
+.posts { list-style: none; margin: 2rem 0 0; padding: 0; display: grid; gap: 2.5rem; }
+.posts h2 { margin: .25rem 0 .5rem; }
+.posts p { margin: 0; max-width: 40rem; }
+.date { color: var(--soft); font-size: .95rem; margin: 0 0 .5rem; }
+.post img { display: block; margin: 2rem 0; }
