@@ -35,3 +35,8 @@ footer a { color: #fff; }
 .posts p { margin: 0; max-width: 40rem; }
 .date { color: var(--soft); font-size: .95rem; margin: 0 0 .5rem; }
 .post img { display: block; margin: 2rem 0; }
+h3 { font-size: 1.25rem; font-weight: 600; line-height: 1.3; margin: 1.75rem 0 .25rem; }
+.posts h3 { margin: .25rem 0 .5rem; }
+.cv li { margin-bottom: .4rem; }
+.cv dt { font-weight: 600; margin-top: 1rem; }
+.cv dd { margin: .15rem 0 0; }
