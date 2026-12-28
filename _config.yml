@@ -8,3 +8,12 @@ permalink: pretty
 plugins:
   - jekyll-seo-tag
   - jekyll-sitemap
+
+timezone: Asia/Kolkata
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+      permalink: /blog/:title/
