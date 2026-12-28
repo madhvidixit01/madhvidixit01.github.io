@@ -1,0 +1,16 @@
+---
+layout: default
+title: Blog
+description: Simple, practical writing on marketing, trust and why customers choose a brand.
+---
+<h1>Blog</h1>
+<p class="lead">{{ page.description }}</p>
+<ul class="posts">
+  {% for post in site.posts %}
+  <li>
+    <p class="date">{{ post.date | date: "%-d %B %Y" }}</p>
+    <h2><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h2>
+    <p>{{ post.description }}</p>
+  </li>
+  {% endfor %}
+</ul>
